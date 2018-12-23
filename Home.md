@@ -1,4 +1,5 @@
 # G-Boards: A Custom Electric Longboard
+![GBoards](https://github.com/logordon/G-Boards/blob/master/Project%20Images/DSC06630.JPG)
 
 # Abstract
 I started this project because a college at work had bought a $2000 electric longboard to commute to work. Electric vehicles are becoming more popular in today's world. They are reliable, fast, efficient and most importantly enjoyable to ride on. A quick search on Google and amazon will show a myriad electric longboard listings with varying price ranges from $50 to $2000; but is it really worth spending the money? or can I build a better one on my own? Join me as I find out what it takes to build an electric longboard. 
