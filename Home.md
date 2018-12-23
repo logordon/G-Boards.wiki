@@ -10,7 +10,7 @@ This guide serves as a place for me to note down and document my thoughts, as we
 **Difficulty**: 3.5/5
 
 # Scope
-**G-Boards (V.1)**
+**G-Boards V.1**
 1. **Overview**: how does it work?
 2. **BOM (Bill of Materials)**: what needs to be bought?
 3. **Assembly**: what to do with all the parts?
