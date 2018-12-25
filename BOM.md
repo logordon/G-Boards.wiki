@@ -14,6 +14,7 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 * Tweezers
 * Wire strippers
 * Wire cutters
+* Zip ties
 
 **Extra but not needed**
 * Neoprene foam (extra waterproofing)
