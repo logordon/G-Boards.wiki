@@ -12,6 +12,8 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 * Scissors 
 * Lighter or heat gun
 * Tweezers
+* Wire strippers
+* Wire cutters
 
 **Extra but not needed**
 * Neoprene foam (extra waterproofing)
