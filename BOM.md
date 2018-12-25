@@ -34,5 +34,6 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 * 1 x [1.25" Bolts](https://www.daddiesboardshop.com/dbs-dank-bolts-1-25)
 * 1 x [Skateboard Bearings](https://www.daddiesboardshop.com/independent-abec-5-skateboard-bearings)
 * 1 x [1/8" Risers](https://www.daddiesboardshop.com/lucky-1-8-skateboard-risers-black)
+* 1 x [2.4Ghz Transmitter and Receiver](https://www.ebay.com/itm/2-4Ghz-Wireless-Mini-Remote-Controller-Receiver-Electric-Skateboard-Longboard/232698656013?epid=18016609658&hash=item362debb50d:g:N2IAAOSwhktaqmFS:rk:3:pf:0)
 
 ## Prints
