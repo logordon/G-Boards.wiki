@@ -10,11 +10,16 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 * Screwdrivers
 * Shrink wrap set
 * 10 AWG wire
+* Scissors 
+* Lighter or heat gun
+* Tweezers
 
 **Extra but not needed**
 * Neoprene foam (extra waterproofing)
 * [Plasti Dip](https://www.amazon.com/Performix-11203-Multi-Purpose-Coating-Aerosol/dp/B0006SU3QW) (extra waterproofing)
-* [Liquid Tape](https://www.amazon.com/Gardner-Bender-07315001126-LTB-400-Electrical/dp/B000FPAN2K) (extra waterproofing and shrink wrapping)
+* [Liquid tape](https://www.amazon.com/Gardner-Bender-07315001126-LTB-400-Electrical/dp/B000FPAN2K) (extra waterproofing and shrink wrapping)
+* Braided cable sleeves
+* Helping hands
 
 ## Hardware
 * 1 x [Anti Spark Power On/Off Switch ](https://www.ebay.com/itm/Anti-Spark-Power-On-Off-Switch-for-VESC-or-ESC-electric-skateboard-longboard-LED-/163433527692)
