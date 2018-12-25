@@ -9,7 +9,6 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 * Solder
 * Screwdrivers
 * Shrink wrap set
-* 10 AWG wire
 * Scissors 
 * Lighter or heat gun
 * Tweezers
@@ -36,6 +35,8 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 * 1 x [1/8" Risers](https://www.daddiesboardshop.com/lucky-1-8-skateboard-risers-black)
 * 1 x [10mm Diameter Motor Pulley](http://www.diyeboard.com/motor-pulley-with-10mm-shaft-diameter-with-htd-5m-15-teeth-p-660.html)
 * 1 x [2.4Ghz Transmitter and Receiver](https://www.ebay.com/itm/2-4Ghz-Wireless-Mini-Remote-Controller-Receiver-Electric-Skateboard-Longboard/232698656013?epid=18016609658&hash=item362debb50d:g:N2IAAOSwhktaqmFS:rk:3:pf:0)
+* 10 AWG Wire
+* XT-90 Connectors (male & female)
 
 ## Prints
 1. [Battery Shell Back](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Back.stl)
