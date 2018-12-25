@@ -22,5 +22,12 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 * 1 x [VESC](https://hobbyking.com/en_us/turnigy-sk8-esc-v4-12-for-electric-skateboard-conversion-w-bec.html)
 * 2 x [Turnigy 5000mAh 3S 40C Lipo Pack w/XT-90](https://hobbyking.com/en_us/turnigy-battery-5000mah-3s-40c-lipo-pack-xt-90.html) (_batteries_)
 * 1 x [Turnigy Accucel-6 80W 10A Balancer/Charger LiHV Capable](https://hobbyking.com/en_us/turnigy-accucel-6-80w-10a-balancer-charger-lihv-capable.html) (_a charger for your LiPo packs_)
+* 1 x [6368 BLDC Brushless Motor](https://www.aliexpress.com/item/ESK8-6368-BLDC-outrunner-brushless-motor-190KV-280KV-sensored-sensorless-22-48V-for-electric-balancing-scooter/32844026701.html?spm=a2g0s.9042311.0.0.7e494c4dcImcf1) (D-Shaft, sensorless)
+* 1 x [Alien Drive System Motor Mount](https://alienpowersystem.com/shop/cnc-kit/alien-drive-complete-kits/alien-drive-systems-electric-longboard-diy-kit-50mm-motor/) (_just a way to mount your motors_)
+* 1 (pair) x [Paris 195mm Longboard Trucks](https://www.daddiesboardshop.com/paris-195mm-longboard-trucks-black) 
+* 1 (set of 4) x [Orangatang Kegel Longboard Wheels 80mm](https://www.daddiesboardshop.com/catalogsearch/result/?q=kegel+wheels)
+* 1 x [1.25" Bolts](https://www.daddiesboardshop.com/dbs-dank-bolts-1-25)
+* 1 x [Skateboard Bearings](https://www.daddiesboardshop.com/independent-abec-5-skateboard-bearings)
+* 1 x [1/8" Risers](https://www.daddiesboardshop.com/lucky-1-8-skateboard-risers-black)
 
 ## Prints
