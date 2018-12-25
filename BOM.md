@@ -43,4 +43,4 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 3. [Battery Shell Front](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Front.stl)
 4. [VESC Shell Back](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Back.stl)
 5. [VESC Shell Body](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Body.stl)
-6. [https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Front.stl](VESC Shell Front)
+6. [VESC Shell Front](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Front.stl)
