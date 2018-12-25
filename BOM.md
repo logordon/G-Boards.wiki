@@ -38,9 +38,9 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 * 1 x [2.4Ghz Transmitter and Receiver](https://www.ebay.com/itm/2-4Ghz-Wireless-Mini-Remote-Controller-Receiver-Electric-Skateboard-Longboard/232698656013?epid=18016609658&hash=item362debb50d:g:N2IAAOSwhktaqmFS:rk:3:pf:0)
 
 ## Prints
-1.[Battery Shell Back](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Back.stl)
-2.[Battery Shell Body](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Body.stl)
-3.[Battery Shell Front](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Front.stl)
-4.[VESC Shell Back](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Back.stl)
-5.[VESC Shell Body](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Body.stl)
-6.[https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Front.stl](VESC Shell Front)
+1. [Battery Shell Back](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Back.stl)
+2. [Battery Shell Body](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Body.stl)
+3. [Battery Shell Front](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Front.stl)
+4. [VESC Shell Back](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Back.stl)
+5. [VESC Shell Body](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Body.stl)
+6. [https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Front.stl](VESC Shell Front)
