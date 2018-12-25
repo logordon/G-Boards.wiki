@@ -7,6 +7,8 @@ I started this project because a colleague at work had bought a $2000 electric l
 # Foreword
 This guide serves as a place for me to note down and document my thoughts, as well as what I learned in the process. If you follow this guide carefully and thoroughly you will be able to fabricate your own working electric longboard. As I come up with new solutions and ideas (_and I will_) I will note down further iterations and possibly (_probably_) build another electric longboard, because _why not_?. **Electric longboards are simply amazing**. So for this build, _trust in yourself and you will be fine_.
 
+This particular project is an interesting one, especially if you have not attempted building something of this scale and usage before. Learning about batteries, electronic-speed-controllers, RF transmitters and receivers
+
 **Difficulty**: 3.5/5
 
 # Scope
