@@ -19,7 +19,7 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 ## Hardware
 * 1 x [Anti Spark Power On/Off Switch ](https://www.ebay.com/itm/Anti-Spark-Power-On-Off-Switch-for-VESC-or-ESC-electric-skateboard-longboard-LED-/163433527692)
 (_I had to make mine myself with a 40A/58V ATC fuse but apparently now they sell them all over ebay_)
-* 1 x [VESC](https://hobbyking.com/en_us/turnigy-sk8-esc-v4-12-for-electric-skateboard-conversion-w-bec.html)
+* 1 x [VESC](https://hobbyking.com/en_us/turnigy-sk8-esc-v4-12-for-electric-skateboard-conversion-w-bec.html) (_motor controller_)
 * 2 x [Turnigy 5000mAh 3S 40C Lipo Pack w/XT-90](https://hobbyking.com/en_us/turnigy-battery-5000mah-3s-40c-lipo-pack-xt-90.html) (_batteries_)
 * 1 x [Turnigy Accucel-6 80W 10A Balancer/Charger LiHV Capable](https://hobbyking.com/en_us/turnigy-accucel-6-80w-10a-balancer-charger-lihv-capable.html) (_a charger for your LiPo packs_)
 * 1 x [6368 BLDC Brushless Motor](https://www.aliexpress.com/item/ESK8-6368-BLDC-outrunner-brushless-motor-190KV-280KV-sensored-sensorless-22-48V-for-electric-balancing-scooter/32844026701.html?spm=a2g0s.9042311.0.0.7e494c4dcImcf1) (D-Shaft, sensorless)
