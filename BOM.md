@@ -40,6 +40,8 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 * 1 x [2.4Ghz Transmitter and Receiver](https://www.ebay.com/itm/2-4Ghz-Wireless-Mini-Remote-Controller-Receiver-Electric-Skateboard-Longboard/232698656013?epid=18016609658&hash=item362debb50d:g:N2IAAOSwhktaqmFS:rk:3:pf:0)
 * 10 AWG Wire
 * XT-90 Connectors (male & female)
+* 1 x [ATC/ATO Gauge 30 AMP In-Line Fuse Holder](https://www.amazon.com/gp/product/B01DYPY0E4/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* 1 x [12V Lead Acid Battery Capacity Meter](https://www.amazon.com/gp/product/B077792SJK/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 
 ## Prints
 1. [Battery Shell Back](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Back.stl)
