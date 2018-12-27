@@ -6,11 +6,43 @@ This page will serve as a overview of all the key components that make up electr
 # In General
 The G-Boards has 2 enclosures that house various major components. 
 
-**Battery**:
-* 2 x 5000mAh 3S 40C Lipo Pack
+**Batteries**:
+* 5000mAh 3S 40C Lipo Packs 
 
 **Electronics**:
 * VESC
 * Motor
 * Anti-spark switch 
 * Battery capacity meter (optional)
+
+## Battery Packs
+**Safety**:
+
+The first thing you should concern yourself is being safe when dealing with batteries and taking care of the batteries in a safe manner. Li-Po batteries should be treated with care because not only do they take up the bulk of the project budget, damaging them in any way can shorten the life of the battery or even cause a fire. Now I am not going to teach you everything about batteries but here are some very well written guides on Li-Po batteries.
+1. https://rogershobbycenter.com/lipoguide/ (best battery guide that has everything)
+2. http://thedronegirl.com/2016/07/26/care-lipo-batteries/ (quick guide)
+
+_Other safety tips_:
+* Do not cut both battery leads at the same time
+* Store your batteries in a dry and air-tight container (_I used an air-tight, plastic ammo crate_)
+* Tape off the leads when not in use
+
+**Values and Calculations**:
+
+The next thing you should look into when purchasing batteries is the values stated on the battery: cells, voltage, storage capacity and c-rating. To make this easier to understand, I have broken down the different values regarding Li-Po batteries below using the **5000mAh 3S 40C Li-Po Pack** from the project BOM.
+
+* **Cells and Voltage**:
+
+Li-Po batteries are comprised of individual cells. These individual cells have a nominal voltage about 3.7V and have a fully-charged voltage at 4.2V. The battery I selected for this project was a 3S battery, meaning it has 3 individual Li-Po cells wired in series. Calculation of the maximum pack voltage of the 5000mAh 3S 40C Li-Po pack is 4.2V x 3 cells, which will total to 12.6V. Furthermore, with 2 5000mAh 3S 40C Li-Po packs, we can wire them in series (25.2V total) or in parallel (12.6V total).
+
+* **Storage Capacity**:
+
+Range and speed can be calculated with the storage capacity value of the Li-Po battery. However, all things being said, calculations are calculations and real-world tests need to be made in order to determine the facts. These equations below will give you a very brief and general estimate to calculating the range and speed of the electric longboard.
+
+**Range**: 3.7V (Li-Po nominal voltage) x cells (2 x 3 cells series = 6 cells) x Ah (5) = 111Wh / 10Wh (10Wh = 1km) = 11.1km
+
+**Speed Calculator**: http://calc.esk8.it/#{%22batt-type-lipo%22:1,%22batt-cells%22:6,%22motor-kv%22:280,%22system-efficiency%22:60,%22motor-pulley-teeth%22:15,%22wheel-pulley-teeth%22:36,%22wheel-size%22:90}|
+
+
+
+
