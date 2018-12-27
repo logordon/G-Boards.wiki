@@ -7,13 +7,12 @@ This page will serve as a overview of all the key components that make up electr
 The G-Boards has 2 enclosures that house various major components. 
 
 **Batteries**:
-* 5000mAh 3S 40C Lipo Packs 
+* 5000mAh 3S 40C Lipo Packs
 
 **Electronics**:
 * VESC
 * Motor
 * Anti-spark switch 
-* Battery capacity meter (optional)
 
 ## Battery Packs
 **Safety**:
@@ -42,6 +41,21 @@ Range and speed can be calculated with the storage capacity value of the Li-Po b
 **Range**: 3.7V (Li-Po nominal voltage) x cells (2 x 3 cells series = 6 cells) x Ah (5) = 111Wh / 10Wh (10Wh = 1km) = 11.1km
 
 **Speed Calculator**: [ESK8 speed calculator](http://calc.esk8.it/#{%22batt-type-lipo%22:1,%22batt-cells%22:6,%22motor-kv%22:280,%22system-efficiency%22:60,%22motor-pulley-teeth%22:15,%22wheel-pulley-teeth%22:36,%22wheel-size%22:90}|)
+
+## Electronics
+
+* **VESC**: Vedder Electronic Speed Controller
+
+_Benjamin Vedder_ is an awesome guy who created an open source [http://vedder.se/2015/01/vesc-open-source-esc/](electronic-speed-controlle)r (Vedder-ESC = VESC). The best thing about this VESC is that it can be used with sensor-less motors and still achieve a gradual ramp-up when you begin to accelerate the motor. This VESC can easily be programmed with a GUI tool to best optimize the performance of the motor.
+
+* **Motor**:
+
+Motors can be infuriating to pick and choose from because there are so many out there. Just pick a motor with the right dimensions, right specs and most importantly something you can afford. _There is no shame ordering parts from Aliexpress, the work just as good as branded motors_. _If they work, they work_. 
+
+Generally all retailers will specify the size, KV and voltage of the motor. For example: "6368 BLDC outrunner brushless motor 190KV 280KV 620KV sensored sensorless 22-48V for electric balancing scooter e-skateboard" The **6368** is regards to the dimensions of the motor: 63mm wide by 68mm tall. The 22-48V is the acceptable range of voltage. The KV rating in very simple terms just means: _lower KV = higher torque and higher KV = lower torque_. Torque meaning the ability to climb hills, but in my experience  190KV to 280KV is an acceptable range for daily commutes.
+
+
+* **Anti-Spark Switch**:
 
 
 
