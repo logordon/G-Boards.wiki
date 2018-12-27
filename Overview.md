@@ -41,7 +41,7 @@ Range and speed can be calculated with the storage capacity value of the Li-Po b
 
 **Range**: 3.7V (Li-Po nominal voltage) x cells (2 x 3 cells series = 6 cells) x Ah (5) = 111Wh / 10Wh (10Wh = 1km) = 11.1km
 
-**Speed Calculator**: http://calc.esk8.it/#{%22batt-type-lipo%22:1,%22batt-cells%22:6,%22motor-kv%22:280,%22system-efficiency%22:60,%22motor-pulley-teeth%22:15,%22wheel-pulley-teeth%22:36,%22wheel-size%22:90}|
+**Speed Calculator**: [ESK8 speed calculator](http://calc.esk8.it/#{%22batt-type-lipo%22:1,%22batt-cells%22:6,%22motor-kv%22:280,%22system-efficiency%22:60,%22motor-pulley-teeth%22:15,%22wheel-pulley-teeth%22:36,%22wheel-size%22:90}|)
 
 
 
