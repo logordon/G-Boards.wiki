@@ -46,7 +46,7 @@ Range and speed can be calculated with the storage capacity value of the Li-Po b
 
 * **VESC**: Vedder Electronic Speed Controller
 
-_Benjamin Vedder_ is an awesome guy who created an open source [electronic-speed-controller Vedder-ESC = VESC](http://vedder.se/2015/01/vesc-open-source-esc/). The best thing about this VESC is that it can be used with sensor-less motors and still achieve a gradual ramp-up when you begin to accelerate the motor. This VESC can easily be programmed with a GUI tool to best optimize the performance of the motor.
+_Benjamin Vedder_ is an awesome guy who created an open source electronic-speed-controller [Vedder-ESC = VESC](http://vedder.se/2015/01/vesc-open-source-esc/). The best thing about this VESC is that it can be used with sensor-less motors and still achieve a gradual ramp-up when you begin to accelerate the motor. This VESC can easily be programmed with a GUI tool to best optimize the performance of the motor.
 
 * **Motor**:
 
