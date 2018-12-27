@@ -42,6 +42,7 @@ The parts list for the _G-Boards V.1_ will be split into a few sections: **tools
 * XT-90 Connectors (male & female)
 * 1 x [ATC/ATO Gauge 30 AMP In-Line Fuse Holder](https://www.amazon.com/gp/product/B01DYPY0E4/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * 1 x [12V Lead Acid Battery Capacity Meter](https://www.amazon.com/gp/product/B077792SJK/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* 1 x [19mm 12V 5A Green LED Light Push Button Toggle Switch](https://www.amazon.com/gp/product/B00ZR7MS7Y/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 
 ## Prints
 1. [Battery Shell Back](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Back.stl)
