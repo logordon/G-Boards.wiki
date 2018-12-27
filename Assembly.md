@@ -44,7 +44,7 @@ Installation of the electronics enclosure should be fairly straight forward. The
 * 1 x 19mm 12V 5A Green LED Light Push Button Toggle Switch
 
 **Screws and Hardware**:
-* M2^8mm pan head self tapping screws
+* M2*8mm pan head self tapping screws
 
 # Motor Mount
 Installation of the motor mount just depends on how you fit everything together. If you are discovering a lack of space because of the choice of longboard you may opt for risers which elevate the board away from the trucks, allowing for more space. Be sure to use blue loctite on all the bolts to secure them in place.
