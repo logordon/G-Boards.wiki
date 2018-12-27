@@ -7,7 +7,7 @@ Assembly of G-Boards V.1 is straight forward. There are a total of 3 major compo
 
 
 # Electronics Enclosure
-
+![Electronics Enclosure](https://github.com/logordon/G-Boards/blob/master/Project%20Images/DSC06625.JPG)
 
 # Motor Mount
 ![Motor Mount](https://github.com/logordon/G-Boards/blob/master/Project%20Images/DSC06626.JPG)
