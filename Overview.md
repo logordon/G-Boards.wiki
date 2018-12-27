@@ -4,7 +4,7 @@
 This page will serve as a overview of all the key components that make up electric longboards, in general. I will explain my thought process and will briefly go over what these components do as well as go over what metrics you need to look at when picking parts to buy. Hopefully by the end of this page, you will have a greater understanding of how these parts go together and how to go about sourcing and purchasing or building more "_powerful or up-to-date_" components.
 
 # In General
-The G-Boards has 2 enclosures that house various major components. 
+The G-Boards has 2 enclosures that house various major components. **The main design idea behind how I went about designing the enclosures was that I wanted it to be easy to choose between a parallel or series battery configuration. Batteries in parallel give you less speed but more range and batteries in series will give you more speed but less range.**
 
 **Batteries**:
 * 5000mAh 3S 40C Lipo Packs
