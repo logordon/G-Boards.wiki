@@ -57,6 +57,7 @@ Generally all retailers will specify the size, KV and voltage of the motor. For 
 
 * **Anti-Spark Switch**:
 
+The _Vedder Anti-Spark Switch_ is a simple solution to a generic problem a lot of electric longboarder builders face. Without a battery management system (BMS) (_like this build_) you will need to unplug the batteries to charge them  and when you unplug a high voltage circuit there will be a spark. This can overtime damage the connectors. To remedy this issue, the anti-spark switch gradually ramps the voltage up and down so nothing sudden happens when you turn plug the battery into the system.
 
 
 
