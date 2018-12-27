@@ -22,7 +22,7 @@ This image above might look a little confusing because of all the extra wires _I
 * 2 x Turnigy 5000mAh 3S 40C Lipo Pack w/XT-90
 
 **Screws and Hardware**:
-* M2^8mm pan head self tapping screws
+* M2*8mm pan head self tapping screws
 
 # Electronics Enclosure
 Installation of the electronics enclosure should be fairly straight forward. The components listed below fit into the cutouts on the enclosure itself. For airflow and ventilation 4 small cutouts can be covered with a mesh to keep water and dust out of the enclosure.
