@@ -19,7 +19,7 @@ The G-Boards has 2 enclosures that house various major components.
 
 The first thing you should concern yourself is being safe when dealing with batteries and taking care of the batteries in a safe manner. Li-Po batteries should be treated with care because not only do they take up the bulk of the project budget, damaging them in any way can shorten the life of the battery or even cause a fire. Now I am not going to teach you everything about batteries but here are some very well written guides on Li-Po batteries.
 1. [Long but most detailed battery guide](https://rogershobbycenter.com/lipoguide/) 
-2. [Quick and easy guide](http://thedronegirl.com/2016/07/26/care-lipo-batteries/)
+2. [Quick and easy battery guide](http://thedronegirl.com/2016/07/26/care-lipo-batteries/)
 
 _Other safety tips_:
 * Do not cut both battery leads at the same time
