@@ -52,4 +52,4 @@ Installation of the motor mount just depends on how you fit everything together.
 ![Motor Mount](https://github.com/logordon/G-Boards/blob/master/Project%20Images/DSC06626.JPG)
 
 # Finishing Touches
-For more added protection against dust and water plasti-dip can be painted or sprayed on both enclosures. If you find any holes created from the 3D printing process, liquid tape can be applied to cover up the holes. I added neoprene foam to the enclosures to absorb some of the vibration when riding.
+For more added protection against dust and water plasti-dip can be painted or sprayed on both enclosures. If you find any holes created from the 3D printing process, liquid tape can be applied to cover up the holes. I added neoprene foam to the enclosures to absorb some of the vibration when riding. Loose wires can be secured by zip ties. I added wire braids for added protection, _in case I ever roll over something nasty_. In general, the most important part of the electric longboard is the batteries. Always look ahead, damaging or puncturing the batteries can lead to harmful gasses and possibly a fire.
