@@ -7,3 +7,7 @@ The hardest part about wiring is determining the wire length. Cutting down on ex
 Loop-switch keys are an alternative to an anti-spark switch, however, they do not look professional and become a hassle to plug and unplug. Below is a image of the Vedder anti-spark switch that I used in this project. I realized that this anti-spark switch model has become outdated since I last revisited this project. Surface research on Ebay shows that electronic longboards have become so popular that you can purchase anti-spark switches with 12V and/or 5V rails for other periferals like LED strips.
 
 ![VESC](https://github.com/logordon/G-Boards/blob/master/Project%20Images/DSC06634.JPG)
+
+During this project, I also experimented with a parallel connection. With this configuration I did not need to charge my board for 3 days, going from class to class on campus. In parallel configuration you get more range but you cannot enjoy the thrills of going fast. Since I changed the batteries into a series configuration, I am not able to put the board in full throttle. _My advice is that if you only have space for a 2 batteries, just go with the series configuration_.
+
+![Parallel Harness](https://github.com/logordon/G-Boards/blob/master/Project%20Images/Parallel.JPG)
