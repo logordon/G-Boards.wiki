@@ -11,6 +11,8 @@ The battery enclosure is comprised of 3 3D printed parts that fit together 1 way
 
 ![Battery Configuration](https://github.com/logordon/G-Boards/blob/master/Project%20Images/DSC06633.JPG)
 
+This image above might look a little confusing because of all the extra wires _I thought I needed_. Basically once the 2 Li-Po batteries taped together and securely inserted into the enclosure there should be no movement for maximum protection. Criss-cross the battery power leads and insert them into the enclosure. Female XT-90 leads will need to be mounted on the other side. This will give you the opportunity to fabricate a "Y" harness if you want a parallel battery configuration or a series harness. Pull the balance leads out of the outer balance lead holes. The balance leads between the power leads are for secure storage of the balance leads when you are not charging.
+
 **3 3D Printed Components Required**:
 1. [Battery Shell Back](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Back.stl)
 2. [Battery Shell Body](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/Battery%20Shell%20Body.stl)
@@ -21,8 +23,6 @@ The battery enclosure is comprised of 3 3D printed parts that fit together 1 way
 
 **Screws and Hardware**:
 * M2^8mm pan head self tapping screws
-
-
 
 # Electronics Enclosure
 ![Electronics Enclosure](https://github.com/logordon/G-Boards/blob/master/Project%20Images/DSC06625.JPG)
