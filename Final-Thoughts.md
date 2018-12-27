@@ -17,3 +17,4 @@ As with all projects, I think it is important to reflect on them as a whole so y
 * Longer trucks
 * More powerful motors
 * Wall-wart charging
+* Bigger wheels! (_I live in Boston and there are very few well paved roads, take into account the conditions of roads when picking wheels_)
