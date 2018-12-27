@@ -25,12 +25,31 @@ This image above might look a little confusing because of all the extra wires _I
 * M2^8mm pan head self tapping screws
 
 # Electronics Enclosure
+Installation of the electronics enclosure should be fairly straight forward. The components listed below fit into the cutouts on the enclosure itself. For airflow and ventilation 4 small cutouts can be covered with a mesh to keep water and dust out of the enclosure.
+
 ![Electronics Enclosure](https://github.com/logordon/G-Boards/blob/master/Project%20Images/DSC06625.JPG)
+
+![VESC Enclosure](https://github.com/logordon/G-Boards/blob/master/Project%20Images/VESC%20Enclosure.JPG)
+
+**3 3D Printed Components Required**:
 1. [VESC Shell Back](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Back.stl)
 2. [VESC Shell Body](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Body.stl)
 3. [VESC Shell Front](https://github.com/logordon/G-Boards/blob/master/CAD%20Files/VESC%20Shell%20Front.stl)
 
+**Hardware**:
+* 1 x Anti Spark Power On/Off Switch 
+* 1 x VESC (motor controller)
+* 1 x ATC/ATO Gauge 30 AMP In-Line Fuse Holder
+* 1 x 12V Lead Acid Battery Capacity Meter
+* 1 x 19mm 12V 5A Green LED Light Push Button Toggle Switch
+
+**Screws and Hardware**:
+* M2^8mm pan head self tapping screws
+
 # Motor Mount
+Installation of the motor mount just depends on how you fit everything together. If you are discovering a lack of space because of the choice of longboard you may opt for risers which elevate the board away from the trucks, allowing for more space. Be sure to use blue loctite on all the bolts to secure them in place.
+
 ![Motor Mount](https://github.com/logordon/G-Boards/blob/master/Project%20Images/DSC06626.JPG)
 
 # Finishing Touches
+For more added protection against dust and water plasti-dip can be painted or sprayed on both enclosures. If you find any holes created from the 3D printing process, liquid tape can be applied to cover up the holes. I added neoprene foam to the enclosures to absorb some of the vibration when riding.
